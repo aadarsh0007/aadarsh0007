@@ -171,22 +171,11 @@ Currently Learning:
 
 ---
 
-# 📈 GitHub Activity
+# 📈 GitHub Stats
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aadarsh0007&theme=github_dark" />
-
-<br><br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aadarsh0007&theme=github_dark" />
-
-<br><br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aadarsh0007&theme=github_dark" />
-
-</div>
-
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=aadarsh0007&theme=radical&no-frame=true&margin-w=10" />
+</p>
 ---
 
 # 🏆 Certifications & Achievements
