@@ -171,11 +171,21 @@ Currently Learning:
 
 ---
 
-# 📈 GitHub Stats
+# 📈 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aadarsh0007&show_icons=true" />
-</p>
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aadarsh0007&theme=github_dark" />
+
+<br><br>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aadarsh0007&theme=github_dark" />
+
+<br><br>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aadarsh0007&theme=github_dark" />
+
+</div>
 
 ---
 
