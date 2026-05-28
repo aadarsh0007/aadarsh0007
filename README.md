@@ -173,15 +173,9 @@ Currently Learning:
 
 # 📈 GitHub Stats
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aadarsh0007&theme=github_dark" />
-
-<br><br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aadarsh0007&theme=github_dark" />
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aadarsh0007&show_icons=true" />
+</p>
 
 ---
 
