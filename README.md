@@ -8,9 +8,9 @@
 
 <br>
 
-<img src="https://img.shields.io/github/followers/aadarsh0007?style=for-the-badge&logo=github"/>
-<img src="https://img.shields.io/github/stars/aadarsh0007?style=for-the-badge&logo=github"/>
-<img src="https://komarev.com/ghpvc/?username=aadarsh0007&style=for-the-badge&color=blue"/>
+<img src="https://img.shields.io/github/followers/aadarsh0007?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/github/stars/aadarsh0007?style=for-the-badge&logo=github" />
+<img src="https://komarev.com/ghpvc/?username=aadarsh0007&style=for-the-badge&color=blue" />
 
 </div>
 
@@ -48,6 +48,7 @@ Currently Learning:
 # 💼 Experience
 
 ## 🏢 Software Developer & SEO Intern — Salahkaar Consultants
+
 📍 Pune | Jan 2025 – Sept 2025
 
 ✔ Frontend development using React.js & Flutter  
@@ -64,15 +65,15 @@ Currently Learning:
 <p align="center">
 
 <a href="https://github.com/aadarsh0007">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
 </a>
 
 <a href="https://www.linkedin.com/in/aadarshtapke">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin" />
 </a>
 
 <a href="https://aadarsh0007.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me"/>
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me" />
 </a>
 
 </p>
@@ -85,11 +86,11 @@ Currently Learning:
 
 <p align="left">
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
 
 </p>
 
@@ -99,12 +100,12 @@ Currently Learning:
 
 <p align="left">
 
-<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3"/>
-<img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask"/>
+<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3" />
+<img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter" />
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask" />
 
 </p>
 
@@ -114,11 +115,11 @@ Currently Learning:
 
 <p align="left">
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
 
 </p>
 
@@ -128,14 +129,14 @@ Currently Learning:
 
 <p align="left">
 
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data_Analytics-0A66C2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-FF1493?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data_Analytics-0A66C2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/Artificial_Intelligence-FF1493?style=for-the-badge" />
 
 </p>
 
@@ -153,6 +154,7 @@ Currently Learning:
 ✔ Applied OpenCV preprocessing and data augmentation techniques  
 
 ### 🛠 Technologies Used
+
 `Python` `TensorFlow` `Keras` `OpenCV` `Flask` `CNN` `OCR` `SQLite`
 
 ---
@@ -166,6 +168,7 @@ Currently Learning:
 ✔ Optimized MySQL database operations  
 
 ### 🛠 Technologies Used
+
 `SQL` `MySQL` `DBMS` `Data Analytics`
 
 ---
@@ -178,6 +181,7 @@ Currently Learning:
 ✔ Reporting and analytical insights for operations  
 
 ### 🛠 Technologies Used
+
 `SQL` `MySQL` `Database Design`
 
 ---
@@ -190,6 +194,7 @@ Currently Learning:
 ✔ Interactive Python-based assistant  
 
 ### 🛠 Technologies Used
+
 `Python` `Machine Learning` `NLP` `APIs`
 
 ---
@@ -198,11 +203,17 @@ Currently Learning:
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=aadarsh0007&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=aadarsh0007&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=aadarsh0007&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://streak-stats.demolab.com?user=aadarsh0007&theme=tokyonight&hide_border=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadarsh0007&layout=compact&theme=tokyonight&hide_border=true"/>
+</div>
+
+<br>
+
+<div align="center">
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadarsh0007&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -212,7 +223,7 @@ Currently Learning:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aadarsh0007&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aadarsh0007&theme=tokyo-night&hide_border=true"/>
 
 </div>
 
