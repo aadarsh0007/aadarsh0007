@@ -175,9 +175,11 @@ Currently Learning:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aadarsh0007&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=aadarsh0007&show_icons=true&theme=radical&hide_border=true&count_private=true" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadarsh0007&layout=compact&theme=tokyonight&hide_border=true" width="37%" />
+<br><br>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadarsh0007&layout=compact&theme=radical&hide_border=true" />
 
 </div>
 
