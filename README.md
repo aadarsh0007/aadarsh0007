@@ -171,13 +171,6 @@ Currently Learning:
 
 ---
 
-# 📈 GitHub Stats
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=aadarsh0007&theme=radical&no-frame=true&margin-w=10" />
-</p>
----
-
 # 🏆 Certifications & Achievements
 
 🏅 TCS iON Career Edge – Young Professional  
