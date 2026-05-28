@@ -175,11 +175,11 @@ Currently Learning:
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=aadarsh0007&show_icons=true&theme=radical&hide_border=true&count_private=true" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aadarsh0007&theme=github_dark" />
 
 <br><br>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadarsh0007&layout=compact&theme=radical&hide_border=true" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aadarsh0007&theme=github_dark" />
 
 </div>
 
